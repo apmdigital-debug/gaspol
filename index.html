@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Gaspol — Belanja, Makan, Jalan & Bantu</title>
+  <meta name="claude:search" content="Aplikasi super lokal bergaya ojek online untuk belanja pasar sesuai takaran, pesan makanan, antar penumpang, dan jasa bantu harian. Pengguna masuk sebagai pelanggan, mitra usaha, rider atau admin, lalu memesan, mengonfirmasi, mengantar dan memantau pesanan. Tampilan ponsel berwarna mint dan ungu dengan peta, struk thermal, dan panel admin.">
+  <meta name="description" content="Gaspol: belanja pasar sesuai takaran, pesan makanan, antar penumpang, dan jasa bantu dari mitra lokal terdekat. Bayar per pesanan, tanpa isi saldo.">
+  <meta name="theme-color" content="#3DD6B5">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Gaspol">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/png" href="./icons/favicon.png">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <link rel="preload" href="./fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./fonts/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./css/app.css?v=1.0.0">
+  <script>try { var t = localStorage.getItem('gp_tema'); if (t === 'sistem') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'gelap' : 'terang'; if (t) document.documentElement.dataset.tema = t; } catch (e) { }</script>
+</head>
+<body>
+  <div id="progres" aria-hidden="true"></div>
+  <div id="app">
+    <div class="splash"><div class="logo"><img src="./icons/icon-192.png" width="88" height="88" alt="" style="border-radius:24px"><h1 style="color:inherit">Gaspol</h1><p>Memuat…</p></div></div>
+  </div>
+  <noscript><p style="padding:24px;font-family:sans-serif">Gaspol membutuhkan JavaScript. Aktifkan JavaScript di browser Anda.</p></noscript>
+
+  <script defer src="./js/config.js?v=1.0.0"></script>
+  <script defer src="./js/ikon.js?v=1.0.0"></script>
+  <script defer src="./js/core.js?v=1.0.0"></script>
+  <script defer src="./js/demo.js?v=1.0.0"></script>
+  <script defer src="./js/peta.js?v=1.0.0"></script>
+  <script defer src="./js/struk.js?v=1.0.0"></script>
+  <script defer src="./js/sholat.js?v=1.0.0"></script>
+  <script defer src="./js/wajah.js?v=1.0.0"></script>
+  <script defer src="./js/hal-umum.js?v=1.0.0"></script>
+  <script defer src="./js/hal-pelanggan.js?v=1.0.0"></script>
+  <script defer src="./js/hal-mitra.js?v=1.0.0"></script>
+  <script defer src="./js/hal-kurir.js?v=1.0.0"></script>
+  <script defer src="./js/hal-admin.js?v=1.0.0"></script>
+  <script defer src="./js/mulai.js?v=1.0.0"></script>
+</body>
+</html>
